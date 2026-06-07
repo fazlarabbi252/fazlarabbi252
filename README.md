@@ -1,8 +1,6 @@
-## Hi there 👋
-🎓 BSc Software Engineering (Cybersecurity) — DIU
-🎯 Goal: OSCP | Network Security Engineer
-🔧 Currently: CCNA prep + Python scripting + TryHackMe labs
-📍 Dhaka, Bangladesh
+BSc Software Engineering (Cybersecurity) — DIU
+🎯 OSCP | Network Security Engineer
+Currently: CCNA prep · Python scripting · TryHackMe
 <!--
 **fazlarabbi252/fazlarabbi252** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
